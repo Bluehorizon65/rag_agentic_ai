@@ -1,0 +1,11 @@
+Policy ID: AV-01
+
+All employee devices must have approved antivirus
+or endpoint protection software installed.
+
+Real-time protection must remain enabled.
+
+If antivirus is disabled, enable real-time
+protection and update the malware definitions.
+
+Perform a security scan after enabling protection.

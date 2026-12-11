@@ -1,0 +1,9 @@
+Policy ID: FW-01
+
+Firewalls must remain enabled on employee devices.
+
+Unnecessary inbound network connections must
+be blocked.
+
+If a firewall is disabled, enable the firewall
+and verify the configured network rules.

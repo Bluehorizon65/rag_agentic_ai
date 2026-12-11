@@ -1,0 +1,18 @@
+[
+ {
+  "source": "rag_project/data/antivirus.txt",
+  "content": "Policy ID: AV-01\n\nAll employee devices must have approved antivirus\nor endpoint protection software installed.\n\nReal-time protection must remain enabled.\n\nIf antivirus is disabled, enable real-time\nprotection and update the malware definitions.\n\nPerform a security scan after enabling protection."
+ },
+ {
+  "source": "rag_project/data/firewall.txt",
+  "content": "Policy ID: FW-01\n\nFirewalls must remain enabled on employee devices.\n\nUnnecessary inbound network connections must\nbe blocked.\n\nIf a firewall is disabled, enable the firewall\nand verify the configured network rules."
+ },
+ {
+  "source": "rag_project/data/mfa.txt",
+  "content": "Policy ID: MFA-01\n\nMulti-factor authentication must be enabled for all\nemployee accounts.\n\nIf MFA is disabled, employees must enable\nmulti-factor authentication using an approved\nauthenticator application or security key.\n\nAdministrators must verify MFA enrollment after\nthe employee completes the setup."
+ },
+ {
+  "source": "rag_project/data/passwords.txt",
+  "content": "Policy ID: PWD-01\n\nEmployees must use strong and unique passwords.\n\nPasswords must contain at least 15 characters\nunder the organization's example password policy.\n\nEmployees must not share passwords or reuse\npasswords across different accounts.\n\nCompromised passwords must be changed immediately."
+ }
+]

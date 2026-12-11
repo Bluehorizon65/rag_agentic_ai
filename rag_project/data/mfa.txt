@@ -1,0 +1,11 @@
+Policy ID: MFA-01
+
+Multi-factor authentication must be enabled for all
+employee accounts.
+
+If MFA is disabled, employees must enable
+multi-factor authentication using an approved
+authenticator application or security key.
+
+Administrators must verify MFA enrollment after
+the employee completes the setup.
